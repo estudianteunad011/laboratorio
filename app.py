@@ -19,7 +19,7 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-st.title('🌬️ Calidad del Aire en Colombia')
+st.title('🌬️ Calidad del Aire en Colombia..')
 st.markdown('**Dashboard interactivo para comunicar los resultados del EDA de la Tarea 3 a audiencia no técnica** | Curso: Programación para el análisis de datos (203008069) - UNAD | Estudiante: Andres David Ayala Cortes')
 st.markdown('Este dashboard usa los **mismos datos y las mismas conclusiones de la Tarea 3**. No es un análisis nuevo. La diferencia es que aquí cualquier persona puede explorarlos sin saber programar, usando los filtros de la izquierda.')
 st.markdown('---')
